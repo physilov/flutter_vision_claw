@@ -154,3 +154,43 @@ As a fallback, `app_links` listens to the URL stream and a 2-second polling time
 | `app_links` | Deep link URI stream |
 | `share_plus` | Native share sheet for captured photos |
 | `url_launcher` | URL scheme diagnostics / debug |
+
+---
+
+## Roadmap
+
+### Glasses interaction
+- [ ] **Audio capture** — stream microphone input from the glasses alongside video
+- [ ] **Wink-to-capture gesture** — detect the glasses' built-in wink gesture to trigger photo capture hands-free
+- [ ] **Touch pad controls** — map the Ray-Ban frame touch gestures (tap, swipe) to in-app actions
+- [ ] **Battery & connection status** — display real-time battery level and signal strength in the stream UI
+- [ ] **Video recording** — record stream segments to the device camera roll with start/stop controls
+- [ ] **Zoom & pan** — pinch-to-zoom overlay on the stream texture
+
+### Seamless UX
+- [ ] **Auto-reconnect** — automatically re-pair glasses when the app is foregrounded if the connection was lost
+- [ ] **Onboarding flow** — guided first-launch walkthrough (install Meta AI → enable Developer Mode → pair)
+- [ ] **Background stream** — keep the video stream alive when the app moves to background (picture-in-picture)
+- [ ] **Haptic feedback layer** — richer haptic patterns for connection events, captures, and AI responses
+- [ ] **Offline mode** — queue actions and sync when back online
+
+### Gemini AI integration
+- [ ] **Live scene understanding** — pipe each video frame to Gemini Vision API for real-time object/scene description
+- [ ] **"What am I looking at?"** — on-demand voice query that sends the current frame to Gemini and reads the answer aloud via TTS
+- [ ] **Contextual overlays** — render Gemini-generated labels and bounding boxes on top of the stream texture
+- [ ] **Conversation memory** — maintain a rolling context window so follow-up questions reference earlier frames
+- [ ] **Multimodal search** — combine audio (from glasses mic) + video frame as a single Gemini prompt
+
+### OpenClaw personal assistant
+- [ ] **Always-on assistant** — integrate OpenClaw agent loop: glasses camera feeds perception, Gemini/Claude handles reasoning, TTS speaks results
+- [ ] **Task execution** — let the assistant take actions (set reminders, send messages, search the web) triggered by voice or gesture
+- [ ] **Knowledge base** — attach a personal vector store so the assistant can answer questions about the user's own notes and documents
+- [ ] **Custom wake word** — activate the assistant hands-free with a configurable wake phrase
+- [ ] **Agent tool use** — expose glasses camera + microphone as tools the OpenClaw agent can invoke autonomously
+
+### Workspace integration
+- [ ] **Google Workspace** — share captured photos/videos directly to Drive, attach frames to Docs/Slides, and trigger Meet recording from the glasses
+- [ ] **Notion** — one-tap "add to Notion" action to append a photo + AI caption to a selected page
+- [ ] **Slack / Teams** — send clips or AI-summarised moments to a workspace channel without leaving the app
+- [ ] **Calendar awareness** — detect when the user is in a meeting (via calendar API) and offer meeting-specific actions (take notes, transcribe discussion)
+- [ ] **Linear / Jira** — create a bug or task with an attached screenshot directly from the stream screen
